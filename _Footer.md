@@ -1,0 +1,1 @@
+A Tale of Two is the sole property of Off Dragon (a.k.a. Robin Balatbat).
