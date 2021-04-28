@@ -1,5 +1,3 @@
-# Game Mechanics
-
 This section discusses the mechanics of AToT. This includes _Core Mechanic, Movement, Combat, Upgrades, and Game Progression_.
 
 ## Core Mechanic
